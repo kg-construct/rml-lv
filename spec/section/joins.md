@@ -14,6 +14,8 @@ Similar to how  <a data-cite="RML-Core#joins">joins are defined in RML-Core</a>,
 the [=logical view=] in the subject position of the [=join property=] fulfills the role of <a data-cite="RML-Core#child-logical-source">child logical source</a> in the <a data-cite="RML-Core#dfn-join-condition">join condition(s)</a>, but of the [=logical view join=], and is referred to as <dfn>child logical view</dfn>.
 The [=parent logical view=] fulfills the role of the <a data-cite="RML-Core#parent-logical-source">parent logical source</a> in the <a data-cite="RML-Core#dfn-join-condition">join condition(s)</a>, but of the [=logical view join=].
 
+The child map of each <a data-cite="RML-Core#dfn-join-condition">join condition</a> MUST contain only [=logical view references=] to fields of the [=child logical view=] that none of its [=logical view joins=] adds, since the [=logical view joins=] of a [=logical view=] have no order.
+
 | Property                | Domain                | Range                 |
 |-------------------------|-----------------------|-----------------------|
 | `rml:parentLogicalView` | `rml:LogicalViewJoin` | `rml:LogicalView`     |
