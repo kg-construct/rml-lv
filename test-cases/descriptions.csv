@@ -48,3 +48,4 @@ RMLLVTC0010b,Expression Map in Join Condition: Constant,Test a constant-valued e
 RMLLVTC0010c,Expression Map in Join Condition: Template,Test a template-valued expression map in join condition ,no,people.json,people.csv,,output.nq,,,,,
 RMLLVTC0010d,Expression Map in Joined Field: Template,Test a template-valued expression map in joined field ,no,people.json,people.csv,,output.nq,,,,,
 RMLLVTC0010e,Expression Map in Joined Field: Constant,Test a constant-valued expression map in joined field ,no,people.json,people.csv,,output.nq,,,,,
+RMLLVTC0006i,Inner Join without join condition,Test that a join without join condition is an error,yes,,,,,,,,,
