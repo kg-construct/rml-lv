@@ -295,24 +295,24 @@ rmlsh:StructuralAnnotationShape a sh:NodeShape;
         sh:nodeKind sh:BlankNodeOrIRI ;
     ] .
 
-rmlsh:InclusionAnnotationShape a sh:NodeShape;
-    rdfs:label "InclusionAnnotation" ;
+rmlsh:InclusionDependencyAnnotationShape a sh:NodeShape;
+    rdfs:label "InclusionDependencyAnnotation" ;
     rdfs:comment """
-    The InclusionAnnotaton annotation (rml:InclusionAnnotation) is analogous to the notion of inclusion dependency in databases.
+    The InclusionDependency annotation (rml:InclusionDependencyAnnotation) is analogous to the notion of inclusion dependency in databases.
     """ ;
     sh:message """
-    Node must have a valid rml:InclusionAnnotation description.
-    Each InclusionAnnotation annotation requires (additionally to the inherited `rml:onFields` property):
+    Node must have a valid rml:InclusionDependencyAnnotation description.
+    Each InclusionDependencyAnnotation annotation requires (additionally to the inherited `rml:onFields` property):
     - Exactly one `rml:targetView` property
     - Exactly one `rml:targetFields` property.
     """ ;
-    sh:targetClass rml:InclusionAnnotation ;
+    sh:targetClass rml:InclusionDependencyAnnotation ;
     sh:property [
         sh:description """
-        property targetView specifies the LogicalView target of the InclusionAnnotation annotation.
+        property targetView specifies the LogicalView target of the InclusionDependencyAnnotation annotation.
         """ ;
         sh:message """
-        Exactly one rml:targetView property must be specified for each rml:InclusionAnnotation.
+        Exactly one rml:targetView property must be specified for each rml:InclusionDependencyAnnotation.
         """ ;
         sh:path rml:targetView ;
         sh:minCount 1 ;
@@ -320,10 +320,10 @@ rmlsh:InclusionAnnotationShape a sh:NodeShape;
         sh:nodeKind sh:BlankNodeOrIRI ;
     ] , [
         sh:description """
-        property targetFields specifies the Fields target of the InclusionAnnotation.
+        property targetFields specifies the Fields target of the InclusionDependencyAnnotation.
         """ ;
         sh:message """
-        Exactly one rml:targetFields property must be specified for each rml:InclusionAnnotation.
+        Exactly one rml:targetFields property must be specified for each rml:InclusionDependencyAnnotation.
         """ ;
         sh:path rml:targetFields ;
         sh:minCount 1 ;
