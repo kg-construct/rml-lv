@@ -48,3 +48,4 @@ RMLLVTC0010b,Expression Map in Join Condition: Constant,Test a constant-valued e
 RMLLVTC0010c,Expression Map in Join Condition: Template,Test a template-valued expression map in join condition ,no,people.json,people.csv,,output.nq,,,,,
 RMLLVTC0010d,Expression Map in Joined Field: Template,Test a template-valued expression map in joined field ,no,people.json,people.csv,,output.nq,,,,,
 RMLLVTC0010e,Expression Map in Joined Field: Constant,Test a constant-valued expression map in joined field ,no,people.json,people.csv,,output.nq,,,,,
+RMLLVTC0006g,Left Join with absent keys,Test that an absent child key does not match an absent parent key,no,,,,output.nq,,,,,
