@@ -16,6 +16,9 @@ A [=logical view=] (`rml:LogicalView`) has an implicit default <a data-cite="RML
 | `rml:leftJoin`  | `rml:LogicalView`                | `rml:LogicalViewJoin`       |
 | `rml:innerJoin` | `rml:LogicalView`                | `rml:LogicalViewJoin`       |
 
+The relative IRIs generated within a [=logical view=], such as those of the input value maps of a function execution in a [=field=] [[RML-FNML]], are resolved against the <a data-cite="RML-Core#dfn-base-iri">base IRI</a> of the triples map that refers to the [=logical view=].
+It is an error if a [=logical view=] contains a term map that generates IRIs (term type `rml:IRI` or `rml:URI`) and triples maps with different base IRIs refer to it, directly or through logical views on it or joining it, since its [=logical view iteration sequence=] would differ per triples map.
+
 
 ### Logical view iterator {#logicalviewiterator}
 

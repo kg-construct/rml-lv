@@ -1,0 +1,2 @@
+<http://example.org/person/alice> <http://example.org/hasName> "HTTP://EXAMPLE.COM/TRIPLESMAP/ALICE" .
+<http://example.org/person/bob> <http://example.org/hasName> "HTTP://EXAMPLE.COM/TRIPLESMAP/BOB" .
